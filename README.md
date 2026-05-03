@@ -5,12 +5,12 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Language-Bangla%20%26%20English-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Repositories-71+-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Repositories-72+-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Status-Open%20To%20Work-green?style=for-the-badge" />
 </p>
 
 ### 👨‍💻 About Me
-I'm a **Full-Stack Developer** and **SysAdmin** with a passion for building scalable web applications and managing high-performance server environments. With over **71 repositories** and a focus on efficiency, I bridge the gap between code and infrastructure.
+I'm a **Full-Stack Developer** and **SysAdmin** with a passion for building scalable web applications and managing high-performance server environments. With over **72+ repositories** and a focus on efficiency, I bridge the gap between code and infrastructure.
 
 - 🏗️ **Currently Scaling:** **Madrasha Management Software** and **professional tools applications**.
 - 🐧 **Server Guru:** Expert in **Ubuntu VPS** optimization and security management.
