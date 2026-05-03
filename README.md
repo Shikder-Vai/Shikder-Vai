@@ -12,7 +12,7 @@
 ### 👨‍💻 About Me
 I'm a **Full-Stack Developer** and **SysAdmin** with a passion for building scalable web applications and managing high-performance server environments. With over **71 repositories** and a focus on efficiency, I bridge the gap between code and infrastructure.
 
-- 🏗️ **Currently Scaling:** [shishu-sheba-modular](https://github.com/Shikder-Vai/shishu-sheba-modular) and **mmmwebapp**.
+- 🏗️ **Currently Scaling:** **Madrasha Management Software** and **professional tools applications**.
 - 🐧 **Server Guru:** Expert in **Ubuntu VPS** optimization and security management.
 - 💬 **Ask me about:** Web Automation, Backend Architecture, or VPS Troubleshooting.
 - 🌟 **Philosophy:** *"Never give up, and believe in yourself."*
@@ -36,28 +36,26 @@ I'm a **Full-Stack Developer** and **SysAdmin** with a passion for building scal
 ### 🌟 Featured Projects
 <!-- Pins your most important work with a sleek dark theme -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shikder-Vai&repo=shishu-sheba-modular&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shikder-Vai&repo=mmmwebapp&theme=tokyonight" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Shikder-Vai&repo=bitbraintech&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Shikder-Vai&repo=institute-management-backend&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
 ### 📊 Coding Metrics & Activity
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Shikder-Vai&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shikder-Vai&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Shikder-Vai&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Shikder-Vai&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=Shikder-Vai&theme=tokyonight&hide_border=true" />
+  <img width="100%" src="https://streak-stats.demolab.com?user=Shikder-Vai&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
 ### 📈 Contribution Graph
-<p align="center">
-  <img width="100%" src="https://github-showcase.vercel.app/api/activity-graph?username=Shikder-Vai&theme=night-owl&area=true&hide_border=true" />
-</p>
+<p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shikder-Vai&theme=react-dark&hide_border=true&area=true" /> </p>
 
 ---
 
